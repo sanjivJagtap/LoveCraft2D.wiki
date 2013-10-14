@@ -32,6 +32,13 @@ to test, I need two separate draw functions for each layer.  Both should be acti
 **inputs**
 page up and page down should zoom in and out (not sure about which)
 'enter' should take the coordinates back to the anchor.
+arrow keys move camera, or central cursor.
 Then maybe later I'll try and make zooming in and out readjust the mouse position, to be able to zoom into and out of places determined by the mouse position on screen.
 
 Check the Love2d forums to see if something like this has already been done.
+
+
+**Objects on screen**
+grid.
+blocks on grid.
+pulsing beacons that activate when blocks are too small to be seen.
