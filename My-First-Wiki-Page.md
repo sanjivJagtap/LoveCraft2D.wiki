@@ -20,6 +20,15 @@ object[4] -- ladder
 
 of just try and draw stuff that looks different.  I.e. a zone in which we have streaks moving upwards
 
+location={}
+location.grid={}
+location.color={}
+location.object={}
+location.object[1].draw()
+
+It might also be nice to work on a successful zoom function (using mouse).
+
+
 
 **Phase 1**
 The first goal is to make a platformer.  
