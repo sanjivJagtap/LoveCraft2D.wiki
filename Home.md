@@ -5,10 +5,10 @@ LoveCraft2D is my exploratory project in Love 2d.  Loved2d programs are essentia
 I'm going to structure this project as 
 
 * A game folder
-* main.lua (required)
+** main.lua (required)
 * conf.lua (among other things, sets screen size to 1280x720)
 * menu.lua (select which project to load)
 * contributor folder (the main library)
-* project folder* 
+* project folder
 
 
